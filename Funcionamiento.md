@@ -1,0 +1,1 @@
+Explicación de como funciona el algoritmo de enrutamiento de OSPF en IPv6
