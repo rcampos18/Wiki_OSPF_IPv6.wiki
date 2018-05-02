@@ -1,1 +1,1 @@
- [1](https://github.com/rcampos18/Wiki_OSPF_IPv6/wiki) [2](https://github.com/rcampos18/Wiki_OSPF_IPv6/wiki/Presentaci%C3%B3n-del-grupo)   [3](https://github.com/rcampos18/Wiki_OSPF_IPv6/wiki/Funcionamiento)
+ [1](https://github.com/rcampos18/Wiki_OSPF_IPv6/wiki) [2](https://github.com/rcampos18/Wiki_OSPF_IPv6/wiki/Presentaci%C3%B3n-del-grupo)   [3](https://github.com/rcampos18/Wiki_OSPF_IPv6/wiki/Funcionamiento) [4](https://github.com/rcampos18/Wiki_OSPF_IPv6/wiki/Fortalezas-del-algoritmo)
