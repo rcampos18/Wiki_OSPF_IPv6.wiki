@@ -1,0 +1,1 @@
+ [Anterior](https://github.com/rcampos18/Wiki_OSPF_IPv6/wiki) :-1: :+1:    [Siguiente](https://github.com/rcampos18/Wiki_OSPF_IPv6/wiki/Funcionamiento)
