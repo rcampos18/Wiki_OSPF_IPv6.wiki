@@ -1,1 +1,4 @@
-Welcome to the Wiki_OSPF_IPv6 wiki!
+
+```diff
++  Bienvenido a la Wiki sobre el protocolo OSPF en IPv6!
+```
